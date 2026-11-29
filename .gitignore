@@ -1,0 +1,14 @@
+# Private state, secrets, logs, and isolated browser profile
+state.json
+*.tmp
+server.log
+server.log.old
+launcher-profile/
+
+# Python & PyInstaller build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+SmartTV.exe

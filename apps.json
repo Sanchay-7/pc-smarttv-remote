@@ -1,0 +1,71 @@
+{
+  "port": 5050,
+  "pin": "",
+  "browser": "brave",
+  "apps": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "icon": "N",
+      "color": "#b20710",
+      "url": "https://www.netflix.com",
+      "browser": "edge"
+    },
+    {
+      "id": "prime",
+      "name": "Prime Video",
+      "icon": "▶",
+      "color": "#0a6fa8",
+      "url": "https://www.primevideo.com",
+      "browser": "edge"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "icon": "▶",
+      "color": "#c4122f",
+      "url": "https://www.youtube.com/tv",
+      "browser": "edge"
+    },
+    {
+      "id": "hotstar",
+      "name": "JioHotstar",
+      "icon": "★",
+      "color": "#23326b",
+      "url": "https://www.hotstar.com",
+      "browser": "edge"
+    },
+    {
+      "id": "sonyliv",
+      "name": "SonyLIV",
+      "icon": "S",
+      "color": "#1b1b4d",
+      "url": "https://www.sonyliv.com",
+      "browser": "edge"
+    },
+    {
+      "id": "zee5",
+      "name": "ZEE5",
+      "icon": "Z",
+      "color": "#5b1d8a",
+      "url": "https://www.zee5.com",
+      "browser": "edge"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "icon": "♫",
+      "color": "#1b7a40",
+      "url": "https://open.spotify.com",
+      "browser": "edge"
+    },
+    {
+      "id": "brave",
+      "name": "Web",
+      "icon": "🦁",
+      "color": "#c2410c",
+      "url": "https://search.brave.com",
+      "browser": "brave"
+    }
+  ]
+}
